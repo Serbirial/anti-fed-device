@@ -1,0 +1,5 @@
+{
+  "BotTokenFilePath": "token.txt",
+  "BotPrefix": ".",
+  "StartProfiler": true
+}
